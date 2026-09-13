@@ -6,8 +6,8 @@ anything is unclear, see the [support page](support.html) for ways to
 reach us.
 
 Interior AI is offered with a free plan and an optional Premium
-subscription. By using Interior AI you agree to the practices described
-here.
+subscription. This policy explains our practices; permission for
+third-party AI processing is requested separately in the app.
 
 ## Summary
 
@@ -21,9 +21,11 @@ and let you find your work again.
 
 ## What we collect
 
-- **Account identity** — you sign in with Google or Apple. We store the
-  account identifier and email address the provider gives us. This is
-  how your designs, chats, and plan status follow you across devices.
+- **Account identity** — you can continue as a guest or sign in with
+  Apple or Google. Guest use creates an account identifier without
+  requiring an email. For linked accounts, we store the identifier and
+  email address supplied by the sign-in provider so your designs,
+  chats, and plan status can follow you across devices.
 - **Room photos and floor plans** — images you take, pick from your
   library, or draw in the app are uploaded only when you start a
   render, a refinement, or attach them to a chat message.
@@ -37,8 +39,10 @@ and let you find your work again.
   attached photos) are stored so you can continue them later.
 - **Profile preferences** — your first name (optional), the rooms you
   care about, and preferred styles, if you set them during onboarding.
-- **Usage counters** — how many renders you have used against your
-  monthly allowance, and a daily message counter for chat.
+- **Usage counters** — how many renders you have used against your plan's
+  allowance, including the current monthly period for Premium. Premium
+  text chat has no daily message allowance; image generation in chat
+  counts toward the render allowance.
 - **Purchase status** — whether a Premium entitlement is active, via
   our subscription provider. We never see your payment details; Apple
   handles those.
@@ -63,19 +67,37 @@ identifiers, and we do not sell personal data.
 Interior AI relies on a small number of providers. Each receives only
 what is needed for its job:
 
-- **Firebase (Google)** — sign-in, database, and file storage for your
-  account, projects, chats, and images.
-- **OpenAI** — receives your room photo, mask (if any), and prompt to
-  generate and refine renders.
-- **Replicate (running Google's Gemini model)** — receives your chat
-  messages, recent conversation context, and attached photos to
-  generate assistant replies.
-- **RevenueCat** — verifies App Store subscriptions and tells the app
-  whether Premium is active.
-- **Apple** — processes payments, and provides Sign in with Apple.
+- **Our backend and cloud-service providers** — handle authentication,
+  database storage, and file storage for accounts, projects, chats, and images.
+- **Third-party AI processing services** — receive the prompts, selected
+  photos, floor plans, masks, and relevant conversation history needed to
+  generate images, refine designs, and answer chats. Chat context may also
+  include your saved name, room interests, and style preferences.
+- **Third-party subscription-management services** — receive account and
+  purchase information needed to verify subscriptions, restore purchases,
+  and determine whether Premium is active. They do not process your room
+  photos or chat content for this purpose.
+- **App Store payment processing and sign-in services** — Apple processes
+  App Store payments; Apple or Google supplies account information when
+  you choose the corresponding sign-in option. We do not receive your
+  full payment-card details.
 
-These providers process data under their own policies. We do not
-allow them to use your content to market to you.
+Third-party services process the data required for these purposes under
+applicable terms and privacy practices. Our AI features use third-party
+models; they do not run entirely on your device.
+
+## Permission for AI processing
+
+Before AI processing, we explain what data is shared and ask you to agree.
+You can skip during onboarding and browse without agreeing. If you later
+try to generate, edit, or use design chat, the app asks again and does not
+send an AI request unless you accept. Chat attachment uploads also require
+this permission. Relevant saved preferences and conversation history can
+be included to personalise the result.
+
+You can withdraw permission in **Settings → AI Privacy**. This blocks
+future AI requests; it does not recall data already sent or delete existing
+projects. For deletion requests, see below.
 
 ## On-device features
 
@@ -85,17 +107,24 @@ app. Widget thumbnails are cached locally on your device only.
 
 ## Where your data lives and for how long
 
-Your account data is stored in Google Cloud (Firebase) for as long as
+Your account data is stored by our backend and cloud-service providers for as long as
 your account exists. Uploaded photos and renders are kept so your
 project history works; you can delete individual projects in the app.
 
 ## Deleting your account
 
-Open **Settings → Account → Delete account**. After you confirm, the app
-signs you out immediately and deletion continues on our servers even if
-you close the app. We remove your projects, uploaded photos, renders,
-masks, chats, and profile preferences, then delete your sign-in
-account.
+For an account linked to Apple or Google, open **Settings → Account →
+Delete account**. After our backend accepts your request, the app signs
+you out and deletion continues on our servers even if you close the app.
+New AI requests are blocked. Cleanup waits at least ten minutes for active
+renders to finish, then removes projects, uploaded photos, generated renders,
+masks, chats (including message history), and profile preferences before
+removing the sign-in account. Failed cleanup steps are retried.
+
+Guest Settings offers **Sign in** to link the guest account rather than
+Sign out or Delete account. Guests can also request data deletion through
+our [support page](support.html), including their user ID from Settings.
+Copies exported to your device or photo library remain under your control.
 
 Two things are intentionally kept:
 
@@ -109,6 +138,7 @@ Two things are intentionally kept:
 
 ## Your choices
 
+- You can decline or withdraw AI processing permission.
 - You can decline camera and photo access; the app will then only work
   with images you explicitly pick.
 - You can delete any project or chat at any time in the app.

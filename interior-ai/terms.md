@@ -20,11 +20,17 @@ competing service.
 
 ## 3. Free plan, renders, and Premium
 
-- The free plan includes a limited number of renders per month.
+- The free plan includes five renders. Deleting and re-creating an account
+  does not reset retained usage for the same email identity.
 - **Premium** is an auto-renewing subscription purchased through the
-  App Store. It raises the monthly render allowance, allows more
-  variants per generation, and unlocks the design assistant chat for
-  as long as the subscription is active.
+  App Store. While active, weekly, monthly, and yearly plans include
+  1,000 renders per UTC calendar month, up to four variants per generation,
+  and unlimited text conversations with the design assistant. Image
+  generation in chat counts toward the render allowance. Unused renders
+  do not roll over. Weekly billing renewals do not refill the monthly quota;
+  yearly subscribers receive a fresh monthly allowance without needing
+  a monthly payment. Cancelling renewal preserves access until the paid
+  entitlement expires.
 - Prices are shown in the app before you buy. Payment is charged to
   your Apple ID. Subscriptions renew automatically unless cancelled at
   least 24 hours before the end of the current period. You can manage
@@ -33,8 +39,9 @@ competing service.
 - Renders and chat run on third-party AI services. Allowances, model
   choice, and speed may change over time. A failed render is not
   charged against your allowance.
-- To keep limits fair, the app applies reasonable ceilings (for
-  example a daily cap on chat messages) even on Premium.
+- AI generation, editing, and chat require your separate permission to
+  share the necessary data with third-party AI processing services. You
+  can skip or withdraw this permission and continue browsing.
 
 ## 4. Your content
 
@@ -71,9 +78,12 @@ We may suspend or terminate accounts that break these rules.
 
 ## 7. Third-party services
 
-The app depends on providers including Firebase, OpenAI, Replicate,
-RevenueCat, and Apple. Their availability and terms affect the app, and
-we are not responsible for their services.
+Our backend relies on third-party cloud infrastructure, AI processing,
+subscription management, and payment and sign-in services. Our AI design
+features use third-party image-processing and language models. Apple
+handles App Store payments. Provider availability and applicable terms
+may affect the service. Our [Privacy Policy](privacy.html) explains the
+data shared for these purposes and your consent choices.
 
 ## 8. App availability and changes
 
@@ -100,7 +110,10 @@ twelve months before the claim.
 ## 11. Termination
 
 You can stop using the app at any time, and delete your account in
-**Settings → Account → Delete account**. We may suspend or terminate
+**Settings → Account → Delete account** for a linked account. Guests can
+link their account from Settings or contact support to request deletion.
+Deleting the app or your account does not automatically cancel an App Store
+subscription; manage it in your App Store account settings. We may suspend or terminate
 access for breach of these terms. Sections that by their nature should
 survive (content license for stored data pending deletion, disclaimers,
 limitation of liability) do so.
